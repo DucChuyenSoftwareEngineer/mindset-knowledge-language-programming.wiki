@@ -37,3 +37,8 @@ Then the time it will take to search for any particular item will be very less.
 
 Now, If she needs hair oil, She can directly look into the Liquid item box and discard looking into other boxes.
 
+So, arranging data in a particular way can make searching very fast. Hashmap exactly does the same thing.
+
+_Whenever any object is placed inside a hashmap, It doesn't put into it blindly, instead, it puts data in such a way that, searching for data can be done very easily._
+
+
