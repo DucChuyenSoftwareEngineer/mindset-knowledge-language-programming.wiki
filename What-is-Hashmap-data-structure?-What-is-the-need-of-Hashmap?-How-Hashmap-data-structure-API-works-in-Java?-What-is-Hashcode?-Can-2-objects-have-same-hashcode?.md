@@ -14,3 +14,12 @@ The time it will take to search for a particular object will be even high if the
 This is where hashmap will come into the picture.
 
 _Hashmap arranges the objects in such a way, that searching any object in hashmap will be done in almost O(1) complexity._
+
+![258389929_338206361405146_2317008389472090843_n](https://user-images.githubusercontent.com/59278166/166128856-455e80b1-4b0d-4a64-be4a-a1b99646d913.jpg)
+
+
+How arranging items in a particular way can make searching faster. Let's see with an example,
+
+Ms. Khyati is working for XYZ Computers in Bangalore and for a work assignment, she has to relocate to Pune for 1 month.
+Khyati noted down important house items to carry for 1 month and started packing as shown below,
+She packed all items randomly in 2 boxes.
