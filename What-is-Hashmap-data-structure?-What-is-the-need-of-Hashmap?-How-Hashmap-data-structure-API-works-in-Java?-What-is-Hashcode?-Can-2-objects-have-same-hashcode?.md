@@ -20,4 +20,5 @@ How arranging items in a particular way can make searching faster. Let's see wit
 Ms. Khyati is working for XYZ Computers in Bangalore and for a work assignment, she has to relocate to Pune for 1 month.
 Khyati noted down important house items to carry for 1 month and started packing as shown below,
 She packed all items randomly in 2 boxes.
+![whatIsHashmap](https://user-images.githubusercontent.com/59278166/166128881-9c9c5c13-63eb-4672-86a8-76f305a59ac3.png)
 
