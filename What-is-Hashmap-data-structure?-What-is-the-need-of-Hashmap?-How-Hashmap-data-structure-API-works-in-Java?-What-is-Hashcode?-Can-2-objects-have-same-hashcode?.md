@@ -1,13 +1,13 @@
 This is a famous interview question for beginners as well as for experienced, So Let's see what it is all about. Hashmap is a very popular data structure and was found useful for solving many problems due to O(1) time complexity for both get and put operations.
 
-## # What is the need for Hashmap data structure? What problem does it solve?
+## 1, What is the need for Hashmap data structure? What problem does it solve?
 When we have many objects and if we want to search for a particular object among them, 
 How to search??
 
-(Say we have 100 Student object and we want to search Student having Roll No. 35, how to do that?)
+(Say we have 100 Student objects and we want to search Student having Roll No. 35, how to do that?)
 
 We pick one object and see, this is the object we are looking for? No. 
-Pick next object and check again. Repeat the steps until we found the object.
+Pick the next object and check again. Repeat the steps until we found the object.
 Imagine the time it will take???
 
 The time it will take to search for a particular object will be even high if the total objects are more.
